@@ -1,0 +1,183 @@
+/* Scam Alert Directory — public-safety bulletin aesthetic.
+   Palette: ink navy, signal red, paper white, panel blue, steel gray.
+   Type: Bitter (slab display) + Public Sans (body — the U.S. government's typeface). */
+
+:root {
+  --ink: #1d2b45;
+  --red: #c8102e;
+  --red-dark: #9c0c24;
+  --amber: #a05e03;
+  --paper: #ffffff;
+  --panel: #eef2f8;
+  --panel-border: #d5dfec;
+  --steel: #4a5872;
+  --focus: #1a5dc8;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { animation: none !important; transition: none !important; }
+}
+
+body {
+  margin: 0;
+  font-family: "Public Sans", -apple-system, "Segoe UI", Arial, sans-serif;
+  font-size: 19px;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+h1, h2, h3 { font-family: "Bitter", Georgia, serif; line-height: 1.2; }
+h1 { font-size: 2.1rem; margin: 0 0 0.5rem; }
+h2 { font-size: 1.5rem; margin: 2.2rem 0 0.8rem; }
+h3 { font-size: 1.2rem; margin: 1.6rem 0 0.5rem; }
+
+a { color: var(--focus); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+
+/* Header */
+.site-header { background: var(--ink); color: #fff; border-bottom: 5px solid var(--red); }
+.site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; padding-top: 14px; padding-bottom: 14px; }
+.brand { font-family: "Bitter", Georgia, serif; font-weight: 700; font-size: 1.35rem; color: #fff; text-decoration: none; display: flex; align-items: center; gap: 10px; }
+.brand svg { flex: none; }
+.site-nav { margin-left: auto; display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.site-nav a { color: #dfe7f3; text-decoration: none; font-size: 0.95rem; padding: 4px 2px; }
+.site-nav a:hover, .site-nav a[aria-current="page"] { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+
+/* Hero */
+.hero { background: var(--panel); border-bottom: 1px solid var(--panel-border); padding: 44px 0 40px; }
+.hero h1 { font-size: 2.5rem; max-width: 20ch; }
+.hero p.lede { font-size: 1.15rem; max-width: 60ch; color: var(--steel); margin: 0.6rem 0 1.4rem; }
+@media (max-width: 600px) { .hero h1 { font-size: 1.9rem; } }
+
+/* Search */
+.search-box { display: flex; gap: 0; max-width: 560px; }
+.search-box input {
+  flex: 1; font-size: 1.05rem; padding: 12px 14px;
+  border: 2px solid var(--ink); border-right: none; border-radius: 6px 0 0 6px;
+}
+.search-box button {
+  font-size: 1.05rem; font-weight: 600; padding: 12px 20px; cursor: pointer;
+  background: var(--red); color: #fff; border: 2px solid var(--red); border-radius: 0 6px 6px 0;
+}
+.search-box button:hover { background: var(--red-dark); border-color: var(--red-dark); }
+#search-results { margin-top: 14px; }
+#search-results ul { list-style: none; padding: 0; margin: 0; }
+#search-results li { padding: 10px 0; border-bottom: 1px solid var(--panel-border); }
+#search-results .cat { color: var(--steel); font-size: 0.9rem; }
+
+/* Threat badges */
+.badge {
+  display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em;
+  text-transform: uppercase; padding: 3px 10px; border-radius: 4px; vertical-align: middle;
+}
+.badge-active { background: var(--red); color: #fff; }
+.badge-rising { background: #fdf0dd; color: var(--amber); border: 1px solid var(--amber); }
+.badge-classic { background: var(--ink); color: #fff; }
+
+/* Cards */
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; padding: 0; margin: 1.2rem 0; list-style: none; }
+.card {
+  background: var(--panel); border: 1px solid var(--panel-border); border-radius: 8px;
+  padding: 18px 18px 16px; display: flex; flex-direction: column; gap: 8px;
+}
+.card h3 { margin: 0; font-size: 1.1rem; }
+.card a { color: var(--ink); text-decoration: none; }
+.card a:hover { text-decoration: underline; color: var(--focus); }
+.card p { margin: 0; font-size: 0.95rem; color: var(--steel); }
+.card .count { font-size: 0.85rem; color: var(--steel); }
+
+/* Scam list rows */
+.scam-list { list-style: none; padding: 0; margin: 1rem 0; }
+.scam-list li { padding: 16px 0; border-bottom: 1px solid var(--panel-border); }
+.scam-list h3 { margin: 0 0 4px; font-size: 1.15rem; }
+.scam-list p { margin: 4px 0 0; color: var(--steel); font-size: 0.98rem; }
+
+/* Article */
+.eyebrow { font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--steel); font-weight: 600; }
+.eyebrow a { color: var(--steel); }
+article .summary {
+  font-size: 1.12rem; color: var(--ink); background: var(--panel);
+  border-left: 5px solid var(--ink); padding: 16px 18px; border-radius: 0 8px 8px 0; margin: 1.2rem 0 0;
+}
+article { padding-bottom: 3rem; }
+
+/* Red flags — signature element: literal red flag markers */
+.red-flags {
+  background: #fdf2f4; border: 1px solid #f0c3cb; border-radius: 8px;
+  padding: 20px 22px; margin: 1.4rem 0;
+}
+.red-flags h2 { margin: 0 0 0.8rem; color: var(--red-dark); display: flex; align-items: center; gap: 10px; }
+.red-flags ul { list-style: none; padding: 0; margin: 0; }
+.red-flags li {
+  padding: 8px 0 8px 34px; position: relative; border-bottom: 1px dashed #f0c3cb;
+}
+.red-flags li:last-child { border-bottom: none; }
+.red-flags li::before {
+  content: ""; position: absolute; left: 2px; top: 12px; width: 20px; height: 20px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23c8102e' d='M5 2h2v20H5zM8 3h11l-3 4.5L19 12H8z'/%3E%3C/svg%3E");
+  background-size: contain; background-repeat: no-repeat;
+}
+
+/* Step lists */
+.steps { padding-left: 0; margin: 0.6rem 0; list-style: none; counter-reset: step; }
+.steps li { counter-increment: step; position: relative; padding: 8px 0 8px 44px; }
+.steps li::before {
+  content: counter(step); position: absolute; left: 0; top: 8px;
+  width: 30px; height: 30px; border-radius: 50%; background: var(--ink); color: #fff;
+  font-weight: 700; font-size: 0.95rem; display: flex; align-items: center; justify-content: center;
+}
+.checks { list-style: none; padding: 0; margin: 0.6rem 0; }
+.checks li { padding: 7px 0 7px 32px; position: relative; }
+.checks li::before { content: "✓"; position: absolute; left: 4px; color: #1c7a3d; font-weight: 800; }
+
+/* FAQ */
+.faq details { border: 1px solid var(--panel-border); border-radius: 8px; margin: 10px 0; background: var(--panel); }
+.faq summary { cursor: pointer; font-weight: 600; padding: 14px 16px; font-size: 1.02rem; }
+.faq details[open] summary { border-bottom: 1px solid var(--panel-border); }
+.faq details p { padding: 4px 16px 14px; margin: 0; }
+
+/* Report box */
+.report-box { background: var(--ink); color: #fff; border-radius: 8px; padding: 20px 22px; margin: 1.6rem 0; }
+.report-box h2 { color: #fff; margin: 0 0 0.6rem; }
+.report-box a { color: #9fc3ff; }
+.report-box ul { margin: 0; padding-left: 1.2rem; }
+.report-box li { margin: 6px 0; }
+
+/* Alert banner rows (emerging page) */
+.alert-row { border-left: 5px solid var(--red); background: var(--panel); border-radius: 0 8px 8px 0; padding: 14px 18px; margin: 14px 0; }
+.alert-row .date { font-size: 0.85rem; color: var(--steel); }
+.alert-row h3 { margin: 2px 0 4px; }
+.alert-row p { margin: 0; font-size: 0.97rem; }
+.source-note { font-size: 0.85rem; color: var(--steel); }
+
+/* Related */
+.related { background: var(--panel); border-radius: 8px; padding: 16px 20px; margin-top: 2rem; }
+.related h2 { margin: 0 0 0.5rem; font-size: 1.15rem; }
+.related ul { margin: 0; padding-left: 1.2rem; }
+.related li { margin: 5px 0; }
+
+/* Footer */
+.site-footer { background: var(--ink); color: #c6d2e4; margin-top: 3rem; padding: 30px 0 36px; font-size: 0.92rem; border-top: 5px solid var(--red); }
+.site-footer a { color: #9fc3ff; }
+.site-footer .cols { display: flex; flex-wrap: wrap; gap: 24px 60px; margin-bottom: 18px; }
+.site-footer ul { list-style: none; padding: 0; margin: 6px 0 0; }
+.site-footer li { margin: 4px 0; }
+.site-footer .foot-head { color: #fff; font-weight: 700; }
+.disclaimer { border-top: 1px solid #33445f; padding-top: 14px; color: #9aa9c2; font-size: 0.85rem; }
+
+/* Utility */
+.section-pad { padding: 10px 0 30px; }
+.breadcrumbs { margin: 22px 0 0; font-size: 0.9rem; }
+main { min-height: 50vh; }
+.skip-link { position: absolute; left: -9999px; background: #fff; padding: 10px 14px; z-index: 10; }
+.skip-link:focus { left: 10px; top: 10px; }

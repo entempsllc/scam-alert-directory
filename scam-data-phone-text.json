@@ -1,0 +1,170 @@
+{
+  "category": "Phone & Text Scams",
+  "categorySlug": "phone-text-scams",
+  "categoryIntro": "The phone is still the scammer's favorite weapon, and text messages are catching up fast. These scams work because a ringing phone feels urgent and personal. The single best defense: hang up, look up the real number yourself, and call back.",
+  "scams": [
+    {
+      "slug": "grandparent-scam",
+      "title": "The Grandparent Scam (Now With AI Voice Cloning)",
+      "threat": "active",
+      "summary": "A caller pretends to be your grandchild in trouble — arrested, in an accident, stranded — and begs for money fast. Scammers now use AI to clone a real grandchild's voice from social media videos, making the call terrifyingly convincing.",
+      "howItWorks": [
+        "The phone rings, often late at night. A panicked young voice says something like \"Grandma? It's me. I'm in trouble and I need help, but please don't tell Mom and Dad.\" If you say a grandchild's name — \"Tyler, is that you?\" — the scammer becomes Tyler. In newer versions, they don't need luck: scammers pull a few seconds of a grandchild's voice from TikTok, Instagram, or YouTube and use free AI tools to clone it. The voice on the phone genuinely sounds like your grandchild.",
+        "A second person may then take over the call, posing as a lawyer, police officer, or bail bondsman. They give specific instructions: withdraw cash, buy gift cards, or hand money to a courier who will come to your door. They insist on secrecy (\"a gag order,\" \"don't embarrass him\") and speed, because both prevent you from checking the story.",
+        "Losses are often $5,000 to $15,000 per incident, and victims are frequently re-targeted with follow-up calls asking for more — bail went up, the other driver is suing, and so on."
+      ],
+      "redFlags": [
+        "Urgent plea for money combined with a demand for secrecy",
+        "The caller says \"don't tell Mom and Dad\" or \"don't call anyone\"",
+        "Payment must be in cash, gift cards, wire transfer, or crypto",
+        "A \"courier\" offers to pick up money at your home",
+        "The caller's story explains away anything odd — a broken nose explains the voice, a borrowed phone explains the number",
+        "You're discouraged from hanging up or told to stay on the line"
+      ],
+      "protect": [
+        "Set a family code word that only real family members know, and agree that any emergency call must include it.",
+        "Hang up and call the grandchild directly on the number you already have — or call their parents. A real emergency survives a five-minute verification.",
+        "Ask a question a stranger couldn't answer, like the name of the family's first pet. Don't supply names yourself; make the caller say them.",
+        "Ask family members to set social media accounts to private, since public videos are the raw material for voice cloning."
+      ],
+      "ifHit": [
+        "If you paid by gift card, call the card company immediately — some funds can be frozen if you act within hours. Keep the cards and receipts.",
+        "If you wired money, call the wire service (Western Union: 1-800-448-1492, MoneyGram: 1-800-926-9400) and ask them to stop the transfer.",
+        "Report to your local police and get a report number.",
+        "Report to the FTC at ReportFraud.ftc.gov and the FBI at ic3.gov."
+      ],
+      "faq": [
+        {
+          "q": "How do scammers know my grandchild's name?",
+          "a": "Often they don't — they wait for you to say it. Others research obituaries, social media, and data broker sites where family connections are listed publicly."
+        },
+        {
+          "q": "Can a scammer really copy a voice from a short video?",
+          "a": "Yes. Current AI tools can produce a convincing voice clone from as little as three seconds of audio, which is why verifying through a separate phone call matters more than trusting your ears."
+        }
+      ]
+    },
+    {
+      "slug": "irs-impersonation-scam",
+      "title": "IRS & Government Impersonation Calls",
+      "threat": "classic",
+      "summary": "A caller claims to be from the IRS, Social Security, or another agency and says you owe money or your benefits are suspended. Pay immediately — by gift card, wire, or crypto — or face arrest. Every part of that is false.",
+      "howItWorks": [
+        "The call may show \"IRS\" or a Washington, D.C. number on caller ID — caller ID is trivially faked. The agent gives a badge number, sometimes your real partial Social Security number (bought from data breaches), and says you owe back taxes or that your SSN was used in a crime. Some versions say your Social Security number has been \"suspended,\" which is not a thing that happens.",
+        "The pressure escalates fast: a warrant will be issued today, your accounts will be frozen, police are on the way. The only way out is immediate payment — and the payment method is always one a real government would never use: gift cards, wire transfers, cryptocurrency ATMs, or mailing cash.",
+        "The real IRS initiates contact by postal mail, never by a threatening phone call, and no government agency accepts gift cards as payment for anything."
+      ],
+      "redFlags": [
+        "Any government caller demanding immediate payment over the phone",
+        "Payment requested via gift card, wire transfer, crypto, or a payment app",
+        "Threats of arrest, deportation, or license suspension today",
+        "Claims your Social Security number is \"suspended\" or \"blocked\"",
+        "Pressure to stay on the phone while you go to the bank or store",
+        "A callback number that isn't listed on the agency's official website"
+      ],
+      "protect": [
+        "Hang up. There is no penalty for hanging up on a real government agency — and it will never be a real government agency.",
+        "If you're worried you might actually owe taxes, call the IRS yourself at 1-800-829-1040 or check your account at IRS.gov.",
+        "Never confirm or 'verify' your Social Security number, bank details, or Medicare number to an inbound caller.",
+        "Let unknown numbers go to voicemail. Scammers rarely leave usable messages; real agencies send letters."
+      ],
+      "ifHit": [
+        "If you shared your SSN, place a free credit freeze with all three bureaus (Equifax, Experian, TransUnion) and visit IdentityTheft.gov for a recovery plan.",
+        "If you paid, contact the gift card company, wire service, or your bank immediately and ask to reverse or freeze the transaction.",
+        "Report the call to the Treasury Inspector General at tigta.gov and to the FTC at ReportFraud.ftc.gov."
+      ],
+      "faq": [
+        {
+          "q": "Will the IRS ever call me?",
+          "a": "Only after sending letters first, and never to demand a specific payment method or threaten immediate arrest. First contact from the IRS is virtually always by mail."
+        },
+        {
+          "q": "The caller knew part of my SSN. Doesn't that prove it's real?",
+          "a": "No. Partial SSNs, addresses, and birthdays circulate in data breach files that scammers buy cheaply. Knowing your information proves nothing about who is calling."
+        }
+      ]
+    },
+    {
+      "slug": "tech-support-scam",
+      "title": "Tech Support Scams (Fake Microsoft, Apple & Geek Squad)",
+      "threat": "active",
+      "summary": "A pop-up, email, or cold call warns that your computer is infected or your account was charged. The 'technician' gets remote access to your computer, 'finds' problems, and then drains your bank account — sometimes convincing victims to move their life savings to 'protect' it.",
+      "howItWorks": [
+        "It starts one of three ways: a browser pop-up with an alarm sound saying your computer is locked and to call a toll-free number; a cold call claiming to be Microsoft or your internet provider; or a fake invoice email from \"Geek Squad\" or \"Norton\" charging $399 for a renewal you never ordered, with a number to call for a refund.",
+        "Once you call, the technician asks to install remote-access software like AnyDesk or TeamViewer \"to run a scan.\" They show you scary-looking screens (ordinary system logs) as proof of infection. Then comes the money step: a fee for repair, or in the refund version, they \"accidentally\" refund too much money — by editing the numbers on your own banking screen — and beg you to send back the difference via gift cards or wire.",
+        "The most devastating version has grown into the FBI's top reported fraud loss category for older adults: the fake technician escalates to a fake bank investigator or government agent who claims your accounts are compromised and you must move everything to a 'secure' account — which belongs to the scammers. Individual losses regularly exceed six figures."
+      ],
+      "redFlags": [
+        "Any pop-up with a phone number — real security warnings never include one",
+        "A caller who knows nothing specific about your device but insists it's infected",
+        "Requests to install AnyDesk, TeamViewer, UltraViewer, or similar remote software",
+        "A 'refund' that overpays you, followed by pleas to send the difference back",
+        "Instructions to move money to a 'safe' or 'secure' account",
+        "Being told to lie to your bank about why you're withdrawing money"
+      ],
+      "protect": [
+        "If a pop-up locks your browser, don't call the number. Close the browser (Ctrl+Alt+Delete on Windows, Force Quit on Mac) or restart the computer. The 'virus' is just a web page.",
+        "Microsoft, Apple, and Amazon do not call customers about infections or suspicious charges. Ever.",
+        "Never grant remote access to anyone who contacted you first.",
+        "If an invoice email worries you, log in to your actual account (typing the address yourself) to check for charges — don't call the number in the email."
+      ],
+      "ifHit": [
+        "Disconnect the computer from the internet, uninstall any remote-access software they had you install, and run a legitimate antivirus scan.",
+        "Call your bank from the number on your card, tell them what happened, and change online banking passwords from a different device.",
+        "If money moved, ask the bank for a fraud claim and recall of transfers the same day — speed matters enormously.",
+        "Report to ic3.gov and ReportFraud.ftc.gov."
+      ],
+      "faq": [
+        {
+          "q": "The caller ID said Microsoft. How is that possible?",
+          "a": "Caller ID spoofing tools let scammers display any name or number. Caller ID should never be treated as proof of identity."
+        },
+        {
+          "q": "They only had remote access for a few minutes. Am I safe?",
+          "a": "Assume not. In minutes they can install hidden software or copy saved passwords. Have the machine checked, change passwords from another device, and watch your accounts closely."
+        }
+      ]
+    },
+    {
+      "slug": "delivery-text-scam",
+      "title": "Fake Delivery & Toll Texts (Smishing)",
+      "threat": "rising",
+      "summary": "A text from 'USPS,' 'FedEx,' or a toll authority says a package is held or a small toll is unpaid. The link leads to a convincing fake site that harvests your credit card and personal details — the tiny fee is bait for a much bigger theft.",
+      "howItWorks": [
+        "You get a text: a package can't be delivered due to an incomplete address, or you owe $6.99 in unpaid tolls, or a customs fee is due. The message includes a link that looks plausible — usps-redelivery-support.com, or a shortened link. Scammers blast these to millions of numbers; they don't know whether you're expecting a package, but enough people always are.",
+        "The link opens a pixel-perfect copy of the USPS, FedEx, or E-ZPass site. It asks you to confirm your name, address, and card number for the small fee. Some versions also ask you to enter a one-time security code — which is actually the code your real bank just texted you, letting scammers add your card to their phone's mobile wallet.",
+        "Your card is then used for purchases, or your details are sold. Because the initial charge was tiny or never happened, many victims don't connect the fraud to the text until weeks later."
+      ],
+      "redFlags": [
+        "Package or toll texts when you haven't ordered anything or driven a toll road",
+        "A link whose address is not exactly usps.com, fedex.com, or your state's official toll site",
+        "Requests for a card number to pay a fee under $10",
+        "Texts from ordinary mobile numbers or foreign country codes claiming to be a company",
+        "Any request to relay a security code that was texted to you",
+        "Urgency: 'your package returns to sender in 24 hours'"
+      ],
+      "protect": [
+        "Never tap links in delivery or toll texts. Go directly to the carrier's real website or app and use your tracking number.",
+        "USPS does not text you fees to release a package, and toll authorities send bills by mail.",
+        "Delete and report: forward scam texts to 7726 (SPAM), which helps carriers block the sender.",
+        "Check toll balances only by typing your toll authority's address yourself."
+      ],
+      "ifHit": [
+        "Call your card issuer, report the card compromised, and get a replacement — don't wait for a fraudulent charge to appear.",
+        "If you entered login credentials anywhere, change that password immediately, plus anywhere you reuse it.",
+        "If you relayed a one-time code, call your bank urgently — ask them to check for new devices or mobile wallets added to your card.",
+        "Report at ReportFraud.ftc.gov."
+      ],
+      "faq": [
+        {
+          "q": "I clicked the link but didn't enter anything. Am I compromised?",
+          "a": "Almost certainly not. These pages steal what you type; simply viewing one rarely causes harm on a modern phone. Delete the text and don't return to the link."
+        },
+        {
+          "q": "Why do the texts come from random email addresses or foreign numbers?",
+          "a": "Scammers rotate through disposable numbers and email-to-text gateways to evade carrier blocking. A legitimate carrier or toll authority uses consistent short codes."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "siteName": "Scam Alert Directory",
+  "tagline": "Know the scam before it knows you",
+  "domain": "https://entempsllc.github.io/scam-alert-directory",
+  "base": "/scam-alert-directory",
+  "description": "A plain-English directory of scams targeting seniors and everyday people. Learn how each scam works, the red flags to watch for, and exactly how to report it.",
+  "feeds": [
+    {
+      "name": "FTC Consumer Alerts",
+      "url": "https://consumer.ftc.gov/blog/rss",
+      "source": "Federal Trade Commission"
+    },
+    {
+      "name": "FBI IC3 Public Service Announcements",
+      "url": "https://www.ic3.gov/PSA/RSS",
+      "source": "FBI Internet Crime Complaint Center"
+    }
+  ]
+}
